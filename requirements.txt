@@ -1,0 +1,2 @@
+# No Python here! Just bash and docker.
+# If you need Python for a bash script, you're doing it wrong.
